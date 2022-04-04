@@ -57,7 +57,7 @@
 * Display total watch time and avg rating on profile page
 * Can order listed movies based off different criteria: reviews
 
-Books = Movies
+<!--- Books = Movies
 Bookshelves = user's personal watch list or want to watch list (on the user's page)
 Reviews = individual reviews on movies
-Read Status = ability to place movies under the different bookshelf categories (on the movie's page)
+Read Status = ability to place movies under the different bookshelf categories (on the movie's page) --->
