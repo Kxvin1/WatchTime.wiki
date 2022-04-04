@@ -19,18 +19,46 @@
   - Watching
   - Plan to Watch
 * Allow users to set and display a personal bio.
+* Display some number of recent reviews made.
+* Display a navbar containing links to log out
+
+## 4. Movie Page
+- Movie Information
+  - Movie Title
+  - Movie Picture
+  - Movie Rating (Star value and number of votes)
+  - Movie Genres
+  - User's Watch Status (displayed if logged in, hidden otherwise)
+  - Movie Synopsis
+  - Movie Basic Info (Length, Release Date, etc.)
+  - Movie Reviews
+
+## 5. Landing Page
+* Navbar (log in, sign up)
+* Display Top Movies
+* Display Recent Movies
+* Footer links to developer's githubs
+
+## 6. Production ReadMe
+* Brief explanation of what the app is and does.
+* How to start development environment.
+* Technologies used.
+* Link to live site.
+* Link to Wiki docs.
+* Discussion of two features that show off the team's technical abilities.
+* Discussion of both challenges faced and the way the team solved them.
+* Code snippets to highlight the best code.
+
+## 7. Bonus Features:
+* Links on movie pages to the trailer
+* Search feature
+* Tags // each person can receive recommendations based on movies they have watched
+* Display total watch time and avg rating on profile page
+* Can order listed movies based off different criteria: reviews
 
 
-// can order listed movies based off different criteria: reviews, 
-
-// non-authorized users can see current top movies
 
 Books = Movies
 Bookshelves = user's personal watch list or want to watch list (on the user's page)
 Reviews = individual reviews on movies
 Read Status = ability to place movies under the different bookshelf categories (on the movie's page)
-
-Bonus Features:
-Links on movie pages to the trailer
-Search feature
-Tags // each person can receive recommendations based on movies they have watched
