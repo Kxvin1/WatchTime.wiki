@@ -2,7 +2,7 @@
 
 ## `/login`
 
-### text
+## text
 
 text
 - `GET /login`
@@ -11,7 +11,7 @@ text
 
 ## `/other`
 
-### text
+## text
 
 text
 - `GET /other`
