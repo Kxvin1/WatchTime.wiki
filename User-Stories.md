@@ -9,7 +9,7 @@
   - indent test: unique identifier for an artist
     - indent test: unique identifier for an artist
       - indent test: unique identifier for an artist
-- test2:
+  - test2:
 
 ### Log In
 
@@ -17,7 +17,7 @@
   - indent test: unique identifier for an artist
     - indent test: unique identifier for an artist
       - indent test: unique identifier for an artist
-- test2:
+  - test2:
 
 ### Demo User
 
@@ -25,7 +25,7 @@
   - indent test: unique identifier for an artist
     - indent test: unique identifier for an artist
       - indent test: unique identifier for an artist
-- test2:
+  - test2:
 
 ### Log Out
 
@@ -33,4 +33,4 @@
   - indent test: unique identifier for an artist
     - indent test: unique identifier for an artist
       - indent test: unique identifier for an artist
-- test2:
+  - test2:
