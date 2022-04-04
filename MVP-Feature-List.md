@@ -15,9 +15,11 @@
 
 ## 3. User Account Page
 - Their personal Watch Lists
-  - Have Watched, Watching, and Plan to Watch
+  - Have Watched
+  - Watching
+  - Plan to Watch
 * Allow users to set and display a personal bio.
-* Dis
+
 
 // can order listed movies based off different criteria: reviews, 
 
