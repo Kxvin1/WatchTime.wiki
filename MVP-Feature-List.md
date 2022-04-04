@@ -50,6 +50,7 @@
 * Code snippets to highlight the best code.
 
 ## 7. Bonus Features
+* Dark Mode
 * Links on movie pages to the trailer
 * Search feature
 * Tags // each person can receive recommendations based on movies they have watched
