@@ -49,7 +49,7 @@
 * Discussion of both challenges faced and the way the team solved them.
 * Code snippets to highlight the best code.
 
-## 7. Bonus Features:
+## 7. Bonus Features
 * Links on movie pages to the trailer
 * Search feature
 * Tags // each person can receive recommendations based on movies they have watched
