@@ -33,3 +33,11 @@
 | review        | text          |       |
 | created_at    | datetime      |  not null |
 | updated-at    | datetime      |  not null |
+
+## `genre table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| genre         | string        | unique, not null |
+| created_at    | datetime      | not null |
+| updated-at    | datetime      | not null |
