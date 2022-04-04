@@ -21,7 +21,7 @@
 | releaseDate   | datetime      | not null |
 | created_at    | datetime      | not null |
 | updated-at    | datetime      | not null |
-* genreId references genre table
+* genreId references genres table
 
 ## `reviews table`
 | column names  | data type     | details|
@@ -36,10 +36,19 @@
 * userId references users table
 * movieId references movies table
 
-## `genre table`
+## `genres table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | genre         | string        | unique, not null |
 | created_at    | datetime      | not null |
 | updated-at    | datetime      | not null |
+
+## `movie_genre_join table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| movieId       | integer       | foreign key, not null|
+| genreId       | integer       | foreign key, not null|
+* movieId references movies table
+* genreId references genres table
