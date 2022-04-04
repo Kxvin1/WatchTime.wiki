@@ -3,20 +3,26 @@
 ## `users table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id            | right-aligned | $1600 |
+| username      | centered      |   $12 |
+| email         | are neat      |    $1 |
+| created_at    | are neat      |    $1 |
+| updated-at    | are neat      |    $1 |
 
 ## `movies table`
-| Tables        | Are           | Cool  |
+| column names  | data type     | details|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id            | right-aligned | $1600 |
+| username      | centered      |   $12 |
+| email         | are neat      |    $1 |
+| created_at    | are neat      |    $1 |
+| updated-at    | are neat      |    $1 |
 
 ## `reviews table`
-| Tables        | Are           | Cool  |
+| column names  | data type     | details|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id            | right-aligned | $1600 |
+| username      | centered      |   $12 |
+| email         | are neat      |    $1 |
+| created_at    | are neat      |    $1 |
+| updated-at    | are neat      |    $1 |
