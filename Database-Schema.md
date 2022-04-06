@@ -5,7 +5,7 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
 | username      | string        | unique, not null |
-| email         | string        | unique, not null, indexed? |
+| email         | string        | unique, not null |
 | created_at    | datetime      | not null |
 | updated-at    | datetime      | not null |
 
@@ -15,7 +15,7 @@
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | title         | string        |   not null |
-| genreId       | integer       | foreign key (genre Id) |
+| genreId       | integer       | foreign key |
 | synopsis      | text          | not null      |
 | runtime       | integer       | not null |
 | releaseDate   | datetime      | not null |
@@ -43,12 +43,3 @@
 | genre         | string        | unique, not null |
 | created_at    | datetime      | not null |
 | updated-at    | datetime      | not null |
-
-## `movie_genre_join table`
-| column names  | data type     | details|
-| ------------- |:-------------:| -----:|
-| id            | integer       | PK, not null |
-| movieId       | integer       | foreign key, not null|
-| genreId       | integer       | foreign key, not null|
-* movieId references movies table
-* genreId references genres table
