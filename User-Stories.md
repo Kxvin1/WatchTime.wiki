@@ -34,8 +34,9 @@
 
 ### Log Out
 
-- test:
-  - indent test: unique identifier for an artist
-    - indent test: unique identifier for an artist
-      - indent test: unique identifier for an artist
-  - test2:
+- As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  - While on any page of the site:
+    - I can log out of my account and be redirected to a page displaying recent movie releases and most popular movies.
+      - So that I can easily log out and keep my information secure.
+
+### 
