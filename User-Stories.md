@@ -48,8 +48,12 @@
 ### Read
 
 - As a logged in user, I want to be able to view all the movies on each of the three available Watch Lists.
-  - redirect from list to movie page
+  - On the Watch List page, I would like to be able to click on the title of a movie and be redirected to the Info Page for that movie.
 
 ### Update
 
+- As a logged in user, I want to be able to edit which movies are on each of the three available Watch Lists.
+
 ### Delete
+
+- As a logged in user, I want to be able to remove which movies are on each of the three available Watch Lists.
