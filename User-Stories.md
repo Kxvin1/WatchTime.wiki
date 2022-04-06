@@ -39,4 +39,17 @@
     - I can log out of my account and be redirected to a page displaying recent movie releases and most popular movies.
       - So that I can easily log out and keep my information secure.
 
-### 
+## Watch Lists
+
+### Create
+
+- As a logged in user, I want to be able to add movies to one of the three available Watch Lists.
+
+### Read
+
+- As a logged in user, I want to be able to view all the movies on each of the three available Watch Lists.
+  - redirect from list to movie page
+
+### Update
+
+### Delete
