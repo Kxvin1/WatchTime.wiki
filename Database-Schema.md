@@ -57,3 +57,11 @@
 * `userId` references `users` table
 * `movieId` references `movies` table
 * `watchStatusId`  references `watchStatus` table
+
+## `watchStatus table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| userId        | integer       | foreign key, not null |
+| name          | string        | not null |
+* `userId` references `users` table
