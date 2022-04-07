@@ -43,3 +43,14 @@
 | genre         | string        | unique, not null |
 | created_at    | datetime      | not null |
 | updated-at    | datetime      | not null |
+
+## `watchList table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| userId        | integer       | foreign key, not null |
+| movieId       | integer       | foreign key, not null |
+| watchStatusId | integer       | foreign key, not null |
+* userId references users table
+* movieId references movies table
+* watchStatusId  references watchStatus table
