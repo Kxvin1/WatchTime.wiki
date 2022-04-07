@@ -14,6 +14,6 @@ This web app uses the following API routes to dynamically update the page to cre
   - `POST /movies/:movieId`
   - `PUT /movies/:movieId`
 
-3 Options:
+2 Options:
 1) Full dynamic
 2) Reviews on the movie page, but the form is a redirect
