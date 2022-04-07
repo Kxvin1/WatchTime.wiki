@@ -45,6 +45,17 @@ This page displays an image gallery of all of the movies in the database. (add m
 
 ***
 
+## `/movies/:movieId`
+
+## Specific Movie Page
+
+This page displays information about a specific movie.
+
+- `GET /movies/:movieId`
+
+
+***
+
 ## `/watchlist`
 
 ## Watchlist Page
