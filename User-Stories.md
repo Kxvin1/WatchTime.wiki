@@ -15,6 +15,7 @@
   - When I am on the `/signup` page:
     - I would like to be able to enter an email, username, and password on the clearly laid out form.
     - I would like the website to log me in upon successful completion of the sign up form.
+      - I would like the website to redirect me to my watch lists upon sign up.
       - So that I can access the site's functionality.
   - When I enter invalid data on the sign up form:
     - I would like to be informed of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
