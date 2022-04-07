@@ -65,7 +65,7 @@ If logged in, this page displays the logged in user's current list of all movies
 - `GET /watchlist`
 - `POST /watchlist`
 - `PUT/PATCH /watchlist`
-- `DELETE /watchlist/:id`
+- `DELETE /watchlist/delete`
 
 ***
 
