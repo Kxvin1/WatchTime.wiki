@@ -44,6 +44,7 @@
 ### Create
 
 - As a logged in user, I want to be able to add movies to one of the three available Watch Lists.
+  - I would like for the changes to be made to the page without having to reload the page.
 
 ### Read
 
@@ -53,7 +54,33 @@
 ### Update
 
 - As a logged in user, I want to be able to edit which movies are on each of the three available Watch Lists.
+  - I would like for the changes to be made to the page without having to reload the page.
 
 ### Delete
 
 - As a logged in user, I want to be able to remove which movies are on each of the three available Watch Lists.
+  - I would like a confirmation and cancel button to appear to make sure that I want to delete the movie from my Watch List.
+    - Upon successful deletion, I would like for the changes to be made to the page without having to reload the page.
+
+## Movie Pages
+
+### Display
+
+- As a user, regardless of whether or not I am logged in, I would like to be able to view information about the movie
+  - Information I would like displayed includes: Title, Picture, Synopsis, Average Rating, Genre, Reviews and Basic Info.
+
+### User Interaction
+
+- As a logged in user, I would also like to interact with the movie information page.
+  - I would like to be able to give it a rating from 1 to 5 stars and that rating persist when I leave the page.
+  - I would like to be able to set the movie to one of my Watch Lists and that choice persist when I leave the page.
+  - I would like to be able to leave a review for the movie at the bottom of the page.
+    - I would like to be able to edit a review I have left by clicking a button and filling out a form.
+      - Upon successful completion of the review, I would like the review to appear at the top of the reviews without having to reload the page.
+    - I would like the edit form to be prefilled with my previous review.
+      - Upon successful completion of the edit form, I would like the change to be reflected on the page without having to reload the page.
+    - When I enter invalid data on the review or edit form:
+      - I would like the website to inform me of the validations I failed to pass.
+    - I would like to be able to delete a review I have left on the movie.
+      - I would like a confirmation and cancel button to appear to make sure that I want to delete the review from the movie.
+        - Upon successful deletion, I would like the page to reflect the change without having to reload the page.
