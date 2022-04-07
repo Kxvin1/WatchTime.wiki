@@ -1,5 +1,11 @@
 # User Stories
 
+## Navigation Bar
+- As an unauthorized user, I would like to have a Login and Register button.
+  - So that I can easily log in or register to the site and start accessing the site's functionality.
+- As a logged in user, I would like a button to easily take me to my user page (`/users/:id`).
+- I would like a button to easily take me to the landing page (`/`).
+
 ## Users
 
 
@@ -41,6 +47,7 @@
 
 ## Watch Lists
 
+
 ### Create
 
 - As a logged in user, I want to be able to add movies to one of the three available Watch Lists.
@@ -64,6 +71,7 @@
 
 ## Movie Pages
 
+
 ### Display
 
 - As a user, regardless of whether or not I am logged in, I would like to be able to view information about the movie
@@ -84,3 +92,12 @@
     - I would like to be able to delete a review I have left on the movie.
       - I would like a confirmation and cancel button to appear to make sure that I want to delete the review from the movie.
         - Upon successful deletion, I would like the page to reflect the change without having to reload the page.
+
+## Landing Page
+
+
+### Display
+
+- As a user, regardless of log in status, I would like to be able to see a list of recent releases as well as a list of popular movies.
+- As a logged in user, I would like for my three available Watch Lists to be displayed
+  - So that I can easily navigate to their dedicated pages.
