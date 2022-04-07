@@ -54,5 +54,6 @@ Tbd
 
 - `GET /reviews`
 - `POST /reviews`
-
+- `PUT/PATCH /reviews`
+- `DELETE /reviews/:id`
 
