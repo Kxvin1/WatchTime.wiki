@@ -2,9 +2,6 @@
 
 This will be based off of [Goodreads](https://www.goodreads.com/).
 
-<a href="https://www.goodreads.com/" target="_blank">Goodreads</a>
-<a href="http://example.com/" target="_blank">Hello, world!</a>
-
 WatchTime, a [Goodreads](https://www.goodreads.com/) clone, is a website that allows users to explore a movie database. 
   - Users will be able to add movies to their own personal watch list and they will be able to set the status of that movie: watched, want to watch, and currently watching. 
   - Users will also be able to write their own reviews for any movie.
