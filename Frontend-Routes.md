@@ -49,7 +49,7 @@ This page displays an image gallery of all of the movies in the database. (add m
 
 ## Movies Page (Specific Movie)
 
-This page displays information about a specific movie.
+This page displays information about a specific movie. (add more if needed)
 
 - `GET /movies/:movieId`
 
