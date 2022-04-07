@@ -20,6 +20,7 @@ This page displays a signup form
 - `GET /signup`
 - `POST /signup`
 
+***
 
 ## `/`
 
@@ -30,6 +31,8 @@ This page displays the ten most recent movies, the most popular movies, as well 
 - `GET /`
 - `POST /`
 
+***
+
 ## `/movies`
 
 ## Movies Page
@@ -37,6 +40,8 @@ This page displays the ten most recent movies, the most popular movies, as well 
 This page displays an image gallery of all of the movies in the database
 
 - `GET /movies`
+
+***
 
 ## `/watchlist`
 
@@ -48,6 +53,8 @@ If logged in, this page displays the logged in user's current list of all movies
 - `POST /watchlist`
 - `PUT/PATCH /watchlist`
 - `DELETE /watchlist/:id`
+
+***
 
 ## `/movies/:movieId/reviews` (?)
 
