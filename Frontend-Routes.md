@@ -37,7 +37,7 @@ This page displays the ten most recent movies, the most popular movies, as well 
 
 ## `/movies`
 
-## Movies Page
+## Movies Page (All Movies)
 
 This page displays an image gallery of all of the movies in the database. (add more if needed)
 
@@ -47,7 +47,7 @@ This page displays an image gallery of all of the movies in the database. (add m
 
 ## `/movies/:movieId`
 
-## Specific Movie Page
+## Movies Page (Specific Movie)
 
 This page displays information about a specific movie.
 
