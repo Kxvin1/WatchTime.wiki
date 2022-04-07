@@ -5,6 +5,7 @@
 ## Log In Page
 
 This page displays a log in form
+
 - `GET /login`
 - `POST /login`
 
@@ -17,6 +18,7 @@ This page displays a log in form
 ## Sign In Page
 
 This page displays a signup form
+
 - `GET /signup`
 - `POST /signup`
 
@@ -37,7 +39,7 @@ This page displays the ten most recent movies, the most popular movies, as well 
 
 ## Movies Page
 
-This page displays an image gallery of all of the movies in the database
+This page displays an image gallery of all of the movies in the database. (add more if needed)
 
 - `GET /movies`
 
@@ -47,7 +49,7 @@ This page displays an image gallery of all of the movies in the database
 
 ## Watchlist Page
 
-If logged in, this page displays the logged in user's current list of all movies in their list, as well as details such as watch status, rating, review, etc. (tbd what will be here)
+If logged in, this page displays the logged in user's current list of all movies in their list, as well as details such as watch status, rating, review, etc. (add more if needed)
 
 - `GET /watchlist`
 - `POST /watchlist`
@@ -60,7 +62,7 @@ If logged in, this page displays the logged in user's current list of all movies
 
 ## Review Page for Specific Movie
 
-Tbd
+Tbd (add stuff)
 
 - `GET /movies/:movieId/reviews`
 - `POST /movies/:movieId/reviews`
