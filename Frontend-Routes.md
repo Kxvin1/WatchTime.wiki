@@ -46,14 +46,14 @@ If logged in, this page displays the logged in user's current list of all movies
 - `PUT/PATCH /watchlist`
 - `DELETE /watchlist/:id`
 
-## `/reviews` (?)
+## `movies/:movieId/reviews` (?)
 
-## Reviews Page
+## Review Page for Specific Movie
 
 Tbd
 
-- `GET /reviews`
-- `POST /reviews`
-- `PUT/PATCH /reviews`
-- `DELETE /reviews/:id`
+- `GET /movies/:movieId/reviews`
+- `POST /movies/:movieId/reviews`
+- `PUT/PATCH /movies/:movieId/reviews`
+- `DELETE /movies/:movieId/reviews/:reviewId`
 
