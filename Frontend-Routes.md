@@ -26,7 +26,7 @@ This page displays a signup form
 
 ## Home Page
 
-This page displays the ten most recent movies, the most popular movies, as well as a navigation bar with login/signup or logout buttons. 
+This page displays the ten most recent movies, the most popular movies, as well as a navigation bar with login/signup or logout buttons, and links to the developers' GitHubs in the footer. 
 
 - `GET /`
 - `POST /`
