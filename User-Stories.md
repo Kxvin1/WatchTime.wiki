@@ -27,6 +27,7 @@
   - When I am on the `/login` page
     - I would like to be able to enter my email and password on a clearly laid out form.
     - I would like the website to log me in upon successful completion of the log in form.
+      - I would like the website to redirect me to my watch lists upon logging in.
       - So that I can seamlessly access the site's functionality.
   - When I enter invalid data on the log in form:
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -102,3 +103,14 @@
 - As a user, regardless of log in status, I would like to be able to see a list of recent releases as well as a list of popular movies.
 - As a logged in user, I would like for my three available Watch Lists to be displayed
   - So that I can easily navigate to their dedicated pages.
+
+## Profile Page
+
+- As a logged in user, I want to be able to access a profile page
+  - This page should have a profile picture that I can edit.
+  - This page should have an area for a bio that I can fill out.
+  - This page should display all the movies on my watch lists.
+    - I would also like to have a button to take me to my watch lists, so that I can edit them.
+- When I enter invalid data on the profile form:
+  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+    - So that I can try again without needing to refill forms I entered valid data into.
