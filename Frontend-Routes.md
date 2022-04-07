@@ -46,7 +46,7 @@ If logged in, this page displays the logged in user's current list of all movies
 - `PUT/PATCH /watchlist`
 - `DELETE /watchlist/:id`
 
-## `movies/:movieId/reviews` (?)
+## `/movies/:movieId/reviews` (?)
 
 ## Review Page for Specific Movie
 
