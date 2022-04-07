@@ -32,12 +32,27 @@ This page displays the ten most recent movies, the most popular movies, as well 
 ## Movies Page
 
 This page displays an image gallery of all of the movies in the database
+
 - `GET /movies`
 
 ## `/watchlist`
 
-## text
+## Watchlist Page
 
-text
-- `GET /other`
-- `POST /other`
+If logged in, this page displays the logged in user's current list of all movies in their list, as well as details such as watch status, rating, review, etc. (tbd what will be here)
+
+- `GET /watchlist`
+- `POST /watchlist`
+- `PUT/PATCH /watchlist`
+- `DELETE /watchlist/:id`
+
+## `/reviews` (?)
+
+## Reviews Page
+
+Tbd
+
+- `GET /reviews`
+- `POST /reviews`
+
+
