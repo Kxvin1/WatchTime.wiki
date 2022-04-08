@@ -7,8 +7,8 @@
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| username      | string        | unique, not null |
-| email         | string        | unique, not null |
+| username      | string(25)        | unique, not null |
+| email         | string(50)        | unique, not null |
 * username, `unique: true`
 * email, `unique: true`
 
@@ -31,7 +31,7 @@
 | userId        | integer       |  foreign key, not null |
 | movieId       | integer       |  foreign key, not null |
 | rating        | numeric(2,1)  |  not null  |
-| review        | text          |            |
+| review        | text(255)     |            |
 * `userId` references `users` table
 * `movieId` references `movies` table
 
