@@ -56,5 +56,6 @@
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key, not null |
-| watchStatus   | string        | not null |
+| watchStatus   | string        | unique, not null |
 * `userId` references `users` table
+* watchStatus, `unique: true`
