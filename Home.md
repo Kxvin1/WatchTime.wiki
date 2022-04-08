@@ -7,6 +7,7 @@ WatchTime, a website that allows users to explore and have access to a movie dat
     - Watched
     - Want to Watch
     - Currently Watching
+  - Users will be able to view information about movies as well as reviews left by other users.
   - Users will also be able to write their own reviews for any movie.
 
 ## [Feature List ](https://github.com/Kxvin1/WatchTime/wiki/MVP-Feature-List)
