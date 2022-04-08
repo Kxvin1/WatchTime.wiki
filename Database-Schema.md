@@ -54,18 +54,15 @@
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| userId        | integer       | foreign key, not null |
+| shelfId       | integer       | foreign key, not null |
 | movieId       | integer       | foreign key, not null |
-| watchStatus   | string        | not null |
-* `userId` references `users` table
+* `shelfId` references `shelves` table
 * `movieId` references `movies` table
 
-<!--
-Ignore (old table)
-## `watchStatus table`
+## `shelves table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key, not null |
-| name          | string        | not null |
-* `userId` references `users` table -->
+| watchStatus   | string        | not null |
+* `userId` references `users` table
