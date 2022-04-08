@@ -35,7 +35,7 @@
 
 ## 5. Landing Page
 * Navbar (log in, sign up)
-* Display Top Movies
+* Display Editor's Picks
 * Display Recent Movies
 * Footer links to developer's githubs
 
