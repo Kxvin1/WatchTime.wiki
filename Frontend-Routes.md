@@ -49,7 +49,7 @@ This page displays an image gallery of all of the movies in the database. (add m
 
 ## Movies Page (Specific Movie)
 
-This page displays information about a specific movie. (add more if needed)
+This page displays information about a specific movie, as well as reviews left by users. (add more if needed)
 
 - `GET /movies/:movieId`
 
@@ -69,14 +69,4 @@ If logged in, this page displays the logged in user's current list of all movies
 
 ***
 
-## `/movies/:movieId/reviews` (?)
-
-## Review Page for Specific Movie
-
-Tbd (add stuff)
-
-- `GET /movies/:movieId/reviews`
-- `POST /movies/:movieId/reviews`
-- `PUT/PATCH /movies/:movieId/reviews`
-- `DELETE /movies/:movieId/reviews/:reviewId`
-
+## `/movies/:movieId#reviews` (if we have time to play around and get it to work)
