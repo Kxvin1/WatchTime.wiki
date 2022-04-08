@@ -2,7 +2,7 @@
 
 This will be based off of [Goodreads](https://www.goodreads.com/).
 
-WatchTime, a website that allows users to explore and have access to a movie database. 
+WatchTime is where users can view detailed information about movies and read or add reviews about those movies.
   - Users will be able to add movies to their own personal watch list and they will be able to set the status of that movie to any of the following: 
     - Watched
     - Want to Watch
