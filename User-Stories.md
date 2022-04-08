@@ -53,7 +53,6 @@
 ### Create
 
 - As a logged in user, I want to be able to add movies to one of the three available Watch Lists.
-  - I would like for the changes to be made to the page without having to reload the page.
 
 ### Read
 
