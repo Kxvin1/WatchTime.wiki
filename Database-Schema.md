@@ -4,7 +4,7 @@
 
 ## Associations
 
-```
+``` diff
 
 - Users Table
  - One to Many: User hasMany Review
