@@ -25,6 +25,9 @@
 - Genre Table
   - Many to One: genre hasMany movie
 
+- WatchList Table
+  - Join table for movies and shelves (no associations)
+
 ```
 
 
