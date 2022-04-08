@@ -1,6 +1,6 @@
 # Database Schema
 
-![](https://i.imgur.com/5mdn7dg.png)
+![](https://i.imgur.com/u2deGYy.png)
 
 
 ## `users table`
