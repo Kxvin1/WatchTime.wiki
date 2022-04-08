@@ -39,7 +39,7 @@ This page displays the ten most recent movies, the most popular movies, as well 
 
 ## Movies Page (All Movies)
 
-This page displays an image gallery of all of the movies in the database. (add more if needed)
+This page displays an image gallery of all of the movies in the database.
 
 - `GET /movies`
 
@@ -49,9 +49,10 @@ This page displays an image gallery of all of the movies in the database. (add m
 
 ## Movies Page (Specific Movie)
 
-This page displays information about a specific movie, as well as reviews left by users. (add more if needed)
+This page displays information about a specific movie, as well as reviews left by users.
 
 - `GET /movies/:movieId`
+- `POST /movies/:movieId`
 
 
 ***
@@ -60,12 +61,12 @@ This page displays information about a specific movie, as well as reviews left b
 
 ## Watchlist Page
 
-If logged in, this page displays the logged in user's current list of all movies in their list, as well as details such as watch status, rating, review, etc. (add more if needed)
+If logged in, this page displays the logged in user's current list of all movies in their list, as well as details such as watch status, rating, review, etc.
 
 - `GET /watchlist`
 - `POST /watchlist`
 - `PUT/PATCH /watchlist`
-- `DELETE /watchlist/:movieId` (?)
+- `DELETE /watchlist/:movieId`
 
 ***
 
