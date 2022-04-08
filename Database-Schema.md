@@ -55,15 +55,16 @@
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key, not null |
 | movieId       | integer       | foreign key, not null |
-| watchStatusId | integer       | foreign key, not null |
+| watchStatus   | string        | not null |
 * `userId` references `users` table
 * `movieId` references `movies` table
-* `watchStatusId`  references `watchStatus` table
 
+<--- 
+Ignore (old table)
 ## `watchStatus table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key, not null |
 | name          | string        | not null |
-* `userId` references `users` table
+* `userId` references `users` table --->
