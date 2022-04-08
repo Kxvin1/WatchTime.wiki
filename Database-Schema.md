@@ -1,5 +1,8 @@
 # Database Schema
 
+![](https://i.imgur.com/EXAZasc.png)
+
+
 ## `users table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
