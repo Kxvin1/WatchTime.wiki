@@ -59,7 +59,7 @@
 * `userId` references `users` table
 * `movieId` references `movies` table
 
-<--- 
+<!--
 Ignore (old table)
 ## `watchStatus table`
 | column names  | data type     | details|
@@ -67,4 +67,4 @@ Ignore (old table)
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key, not null |
 | name          | string        | not null |
-* `userId` references `users` table --->
+* `userId` references `users` table -->
