@@ -60,31 +60,26 @@
 * `userId` references `users` table
 * watchStatus, `unique: true`
 
-``` diff
+```
 ## Relationships
 
-* User Table
-@@ One to Many: user hasMany review
-# One to Many: user hasMany shelf
+- User Table
+ - One to Many: user hasMany review
+ - One to Many: user hasMany shelf
 
-* Movie Table
-! Many to Many: movie hasMany shelf
-+ One to Many: movie belongsTo genre
+- Movie Table
+  - Many to Many: movie hasMany shelf
+  - One to Many: movie belongsTo genre
 
-### Review Table
+- Review Table
   - Many to One: review belongsTo movie
-@@ Many to One: review belongsTo user
+  - Many to One: review belongsTo user
 
-### Shelf Table
-! Many to Many: shelf hasMany movie
-# Many to One: shelf belongsTo user
+- Shelf Table
+  - Many to Many: shelf hasMany movie
+  - Many to One: shelf belongsTo user
 
-### Genre Table
-+ Many to One: genre hasMany movie
+- Genre Table
+  - Many to One: genre hasMany movie
 
 ```
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
