@@ -6,23 +6,23 @@
 
 ``` diff
 
-- Users Table
++ Users Table
  - One to Many: User hasMany Review
  - One to Many: User hasMany Shelf
 
-- Movies Table
++ Movies Table
   - Many to Many: Movie hasMany Shelf
   - One to Many: Movie belongsTo Genre
 
-- Reviews Table
++ Reviews Table
   - Many to One: Review belongsTo Movie
   - Many to One: Review belongsTo User
 
-- Shelves Table
++ Shelves Table
   - Many to Many: Shelf hasMany Movie
   - Many to One: Shelf belongsTo User
 
-- Genres Table
++ Genres Table
   - Many to One: Genre hasMany Movie
 
 - WatchList Table
