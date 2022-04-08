@@ -9,8 +9,6 @@
 | id            | integer       | PK, not null |
 | username      | string        | unique, not null |
 | email         | string        | unique, not null |
-| created_at    | datetime      | not null |
-| updated_at    | datetime      | not null |
 * username, `unique: true`
 * email, `unique: true`
 
@@ -24,8 +22,6 @@
 | synopsis      | text          | not null      |
 | runtime       | integer       | not null |
 | releaseDate   | datetime      | not null |
-| created_at    | datetime      | not null |
-| updated_at    | datetime      | not null |
 * `genreId` references `genres` table
 
 ## `reviews table`
@@ -36,8 +32,6 @@
 | movieId       | integer       |  foreign key, not null |
 | rating        | numeric(2,1)  |  not null  |
 | review        | text          |            |
-| created_at    | datetime      |  not null |
-| updated_at    | datetime      |  not null |
 * `userId` references `users` table
 * `movieId` references `movies` table
 
@@ -46,8 +40,6 @@
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | genre         | string        | unique, not null |
-| created_at    | datetime      | not null |
-| updated_at    | datetime      | not null |
 * genre, `unique: true`
 
 ## `watchList table`
