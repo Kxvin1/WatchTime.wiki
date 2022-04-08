@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/u2deGYy.png)
 
-## Relationships
+## Associations
 
 ```
 
