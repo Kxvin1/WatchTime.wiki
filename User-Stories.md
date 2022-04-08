@@ -114,6 +114,7 @@
 - As a logged in user, I would also like to interact with the movie information page.
   - I would like to be able to give it a rating from 1 to 5 stars and that rating persist when I leave the page.
   - I would like to be able to set the movie to one of my Watch Lists and that choice persist when I leave the page.
+  - I would like to be able to leave a review on the movie.
 
 ## Landing Page
 
