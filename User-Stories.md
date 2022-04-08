@@ -53,6 +53,8 @@
 ### Create
 
 - As a logged in user, I want to be able to add movies to one of the three available Watch Lists.
+  - If I am on a specific movie's info page, I can click on a button and add that movie to my Watch Lists with the appropriate watch status.
+  - I would like to be able to select my watch status by using a drop down with the available options.
 
 ### Read
 
@@ -63,6 +65,7 @@
 
 - As a logged in user, I want to be able to edit which movies are on each of the three available Watch Lists.
   - I would like for the changes to be made to the page without having to reload the page.
+  - I would like to be able to change my watch status by clicking a drop down with the available options.
 
 ### Delete
 
