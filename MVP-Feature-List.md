@@ -3,7 +3,7 @@
 **WatchTime**, a website where users can view movies as well as reviews, and keep lists about what they want to watch.
 
 ## 1. New account creation, log in, log out, and demo login
-* Users can sign up, log in, and log out. // each person has their own user account
+* Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Logged-in users can set their favorite movie and genre on their account page.
 * Logged-in users can leave reviews on movie pages.
