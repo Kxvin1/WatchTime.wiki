@@ -27,7 +27,7 @@
   - Movie Title
   - Movie Picture
   - Movie Rating (Star value and number of votes)
-  - Movie Genres
+  - Movie Genre
   - User's Watch Status (displayed if logged in, hidden otherwise)
   - Movie Synopsis
   - Movie Basic Info (Length, Release Date, etc.)
