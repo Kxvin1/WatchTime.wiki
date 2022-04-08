@@ -7,8 +7,8 @@
 ``` diff
 
 + Users Table
- - One to Many: User hasMany Review
- - One to Many: User hasMany Shelf
+  - One to Many: User hasMany Review
+  - One to Many: User hasMany Shelf
 
 + Movies Table
   - Many to Many: Movie hasMany Shelf
