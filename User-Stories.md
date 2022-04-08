@@ -125,7 +125,7 @@
 - As a logged in user, I would like for my three available Watch Lists to be displayed
   - So that I can easily navigate to their dedicated pages.
 
-## Profile Page
+## Profile Page -- BONUS
 
 - As a logged in user, I want to be able to access a profile page
   - This page should have a profile picture that I can edit.
