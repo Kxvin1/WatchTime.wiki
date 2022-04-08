@@ -2,6 +2,32 @@
 
 ![](https://i.imgur.com/u2deGYy.png)
 
+## Relationships
+
+```
+
+- User Table
+ - One to Many: user hasMany review
+ - One to Many: user hasMany shelf
+
+- Movie Table
+  - Many to Many: movie hasMany shelf
+  - One to Many: movie belongsTo genre
+
+- Review Table
+  - Many to One: review belongsTo movie
+  - Many to One: review belongsTo user
+
+- Shelf Table
+  - Many to Many: shelf hasMany movie
+  - Many to One: shelf belongsTo user
+
+- Genre Table
+  - Many to One: genre hasMany movie
+
+```
+
+
 
 ## `users table`
 | column names  | data type     | details|
@@ -60,27 +86,3 @@
 * `userId` references `users` table
 * watchStatus, `unique: true`
 
-## Relationships
-
-```
-
-- User Table
- - One to Many: user hasMany review
- - One to Many: user hasMany shelf
-
-- Movie Table
-  - Many to Many: movie hasMany shelf
-  - One to Many: movie belongsTo genre
-
-- Review Table
-  - Many to One: review belongsTo movie
-  - Many to One: review belongsTo user
-
-- Shelf Table
-  - Many to Many: shelf hasMany movie
-  - Many to One: shelf belongsTo user
-
-- Genre Table
-  - Many to One: genre hasMany movie
-
-```
