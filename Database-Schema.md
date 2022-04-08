@@ -60,8 +60,9 @@
 * `userId` references `users` table
 * watchStatus, `unique: true`
 
-```
 ## Relationships
+
+```
 
 - User Table
  - One to Many: user hasMany review
