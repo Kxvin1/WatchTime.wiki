@@ -6,24 +6,24 @@
 
 ```
 
-- User Table
- - One to Many: user hasMany review
- - One to Many: user hasMany shelf
+- Users Table
+ - One to Many: User hasMany Review
+ - One to Many: User hasMany Shelf
 
-- Movie Table
-  - Many to Many: movie hasMany shelf
-  - One to Many: movie belongsTo genre
+- Movies Table
+  - Many to Many: Movie hasMany Shelf
+  - One to Many: Movie belongsTo Genre
 
-- Review Table
-  - Many to One: review belongsTo movie
-  - Many to One: review belongsTo user
+- Reviews Table
+  - Many to One: Review belongsTo Movie
+  - Many to One: Review belongsTo User
 
-- Shelf Table
-  - Many to Many: shelf hasMany movie
-  - Many to One: shelf belongsTo user
+- Shelves Table
+  - Many to Many: Shelf hasMany Movie
+  - Many to One: Shelf belongsTo User
 
-- Genre Table
-  - Many to One: genre hasMany movie
+- Genres Table
+  - Many to One: Genre hasMany Movie
 
 - WatchList Table
   - Join table for movies and shelves (no associations)
