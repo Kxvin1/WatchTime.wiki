@@ -55,7 +55,7 @@
 | imDbRating    | numeric(2,1)  |  not null  |
 | runtime       | integer       | not null |
 | image         | string        | not null |
-| year          | date          | not null |
+| year          | string        | not null |
 * `genreId` references `genres` table
 
 ## `reviews table`
