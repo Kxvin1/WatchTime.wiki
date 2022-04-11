@@ -5,6 +5,8 @@
       "title": "The Shawshank Redemption",
       "image": "https://m.media-amazon.com/images/M/MV5BMDFkYTc0MGEtZmNhMC00ZDIzLWFmNTEtODM1ZmRlYWMwMWFmXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_UX128_CR0,3,128,176_AL_.jpg",
       "imDbRating": "9.2",
+      "synopsis": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency."
+      "runtime": 142,
     },
     {
       "id": "tt0068646",
