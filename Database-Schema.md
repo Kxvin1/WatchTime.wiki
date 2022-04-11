@@ -9,12 +9,12 @@
 + Users Table
   - One to Many: User hasMany Review
   - One to Many: User hasMany Shelf
-  - Many to Many: User hasMany Movie (?)
+  - Many to Many: User hasMany Movie
 
 + Movies Table
   - Many to Many: Movie hasMany Shelf
   - One to Many: Movie belongsTo Genre
-  - Many to Many: Movie hasMany User (?)
+  - Many to Many: Movie hasMany User
 
 + Reviews Table
   - Many to One: Review belongsTo Movie
