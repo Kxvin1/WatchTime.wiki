@@ -38,8 +38,9 @@
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| username      | string(25)        | unique, not null |
-| email         | string(50)        | unique, not null |
+| username      | string(25)    | unique, not null |
+| email         | string(50)    | unique, not null |
+| hashedPassword| string.binary | unique, not null |
 * username, `unique: true`
 * email, `unique: true`
 
