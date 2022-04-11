@@ -1,5 +1,5 @@
 ```
-{
+    {
       "id": "tt0111161",
       "rank": "1",
       "title": "The Shawshank Redemption",
