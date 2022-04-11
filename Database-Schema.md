@@ -53,7 +53,8 @@
 | genreId       | integer       | foreign key |
 | synopsis      | text          | not null      |
 | runtime       | integer       | not null |
-| releaseDate   | datetime      | not null |
+| image         | string        | not null |
+| releaseDate   | date          | not null |
 * `genreId` references `genres` table
 
 ## `reviews table`
