@@ -51,10 +51,11 @@
 | id            | integer       | PK, not null |
 | title         | string        |   not null |
 | genreId       | integer       | foreign key |
-| synopsis      | text          | not null      |
+| synopsis      | text          | not null    |
+| imDbRating    | numeric(2,1)  |  not null  |
 | runtime       | integer       | not null |
 | image         | string        | not null |
-| releaseDate   | date          | not null |
+| year          | date          | not null |
 * `genreId` references `genres` table
 
 ## `reviews table`
@@ -63,7 +64,6 @@
 | id            | integer       |  PK, not null |
 | userId        | integer       |  foreign key, not null |
 | movieId       | integer       |  foreign key, not null |
-| rating        | numeric(2,1)  |  not null  |
 | review        | text(255)     |            |
 * `userId` references `users` table
 * `movieId` references `movies` table
