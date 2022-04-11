@@ -4,7 +4,6 @@
       "rank": "1",
       "title": "The Shawshank Redemption",
       "image": "https://m.media-amazon.com/images/M/MV5BMDFkYTc0MGEtZmNhMC00ZDIzLWFmNTEtODM1ZmRlYWMwMWFmXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Frank Darabont (dir.), Tim Robbins, Morgan Freeman",
       "imDbRating": "9.2",
     },
     {
@@ -12,7 +11,6 @@
       "rank": "2",
       "title": "The Godfather",
       "image": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,1,128,176_AL_.jpg",
-      "crew": "Francis Ford Coppola (dir.), Marlon Brando, Al Pacino",
       "imDbRating": "9.2",
     },
     {
@@ -20,7 +18,6 @@
       "rank": "3",
       "title": "The Dark Knight",
       "image": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Christopher Nolan (dir.), Christian Bale, Heath Ledger",
       "imDbRating": "9.0",
     },
     {
@@ -28,7 +25,6 @@
       "rank": "4",
       "title": "The Godfather: Part II",
       "image": "https://m.media-amazon.com/images/M/MV5BMWMwMGQzZTItY2JlNC00OWZiLWIyMDctNDk2ZDQ2YjRjMWQ0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,1,128,176_AL_.jpg",
-      "crew": "Francis Ford Coppola (dir.), Al Pacino, Robert De Niro",
       "imDbRating": "9.0",
     },
     {
@@ -36,7 +32,6 @@
       "rank": "5",
       "title": "12 Angry Men",
       "image": "https://m.media-amazon.com/images/M/MV5BMWU4N2FjNzYtNTVkNC00NzQ0LTg0MjAtYTJlMjFhNGUxZDFmXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Sidney Lumet (dir.), Henry Fonda, Lee J. Cobb",
       "imDbRating": "9.0",
     },
     {
@@ -44,7 +39,6 @@
       "rank": "6",
       "title": "Schindler's List",
       "image": "https://m.media-amazon.com/images/M/MV5BNDE4OTMxMTctNmRhYy00NWE2LTg3YzItYTk3M2UwOTU5Njg4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Steven Spielberg (dir.), Liam Neeson, Ralph Fiennes",
       "imDbRating": "8.9",
     },
     {
@@ -52,7 +46,6 @@
       "rank": "7",
       "title": "The Lord of the Rings: The Return of the King",
       "image": "https://m.media-amazon.com/images/M/MV5BNzA5ZDNlZWMtM2NhNS00NDJjLTk4NDItYTRmY2EwMWZlMTY3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Peter Jackson (dir.), Elijah Wood, Viggo Mortensen",
       "imDbRating": "8.9",
     },
     {
@@ -60,7 +53,6 @@
       "rank": "8",
       "title": "Pulp Fiction",
       "image": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Quentin Tarantino (dir.), John Travolta, Uma Thurman",
       "imDbRating": "8.9",
     },
     {
@@ -68,7 +60,6 @@
       "rank": "9",
       "title": "The Lord of the Rings: The Fellowship of the Ring",
       "image": "https://m.media-amazon.com/images/M/MV5BN2EyZjM3NzUtNWUzMi00MTgxLWI0NTctMzY4M2VlOTdjZWRiXkEyXkFqcGdeQXVyNDUzOTQ5MjY@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Peter Jackson (dir.), Elijah Wood, Ian McKellen",
       "imDbRating": "8.8",
     },
     {
@@ -76,7 +67,6 @@
       "rank": "10",
       "title": "The Good, the Bad and the Ugly",
       "image": "https://m.media-amazon.com/images/M/MV5BNjJlYmNkZGItM2NhYy00MjlmLTk5NmQtNjg1NmM2ODU4OTMwXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Sergio Leone (dir.), Clint Eastwood, Eli Wallach",
       "imDbRating": "8.8",
     },
     {
@@ -84,7 +74,6 @@
       "rank": "11",
       "title": "Forrest Gump",
       "image": "https://m.media-amazon.com/images/M/MV5BNWIwODRlZTUtY2U3ZS00Yzg1LWJhNzYtMmZiYmEyNmU1NjMzXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Robert Zemeckis (dir.), Tom Hanks, Robin Wright",
       "imDbRating": "8.8",
     },
     {
@@ -92,7 +81,6 @@
       "rank": "12",
       "title": "Fight Club",
       "image": "https://m.media-amazon.com/images/M/MV5BNDIzNDU0YzEtYzE5Ni00ZjlkLTk5ZjgtNjM3NWE4YzA3Nzk3XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "David Fincher (dir.), Brad Pitt, Edward Norton",
       "imDbRating": "8.8",
     },
     {
@@ -100,7 +88,6 @@
       "rank": "13",
       "title": "Inception",
       "image": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Christopher Nolan (dir.), Leonardo DiCaprio, Joseph Gordon-Levitt",
       "imDbRating": "8.7",
     },
     {
@@ -108,7 +95,6 @@
       "rank": "14",
       "title": "The Lord of the Rings: The Two Towers",
       "image": "https://m.media-amazon.com/images/M/MV5BZGMxZTdjZmYtMmE2Ni00ZTdkLWI5NTgtNjlmMjBiNzU2MmI5XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Peter Jackson (dir.), Elijah Wood, Ian McKellen",
       "imDbRating": "8.7",
     },
     {
@@ -116,7 +102,6 @@
       "rank": "15",
       "title": "Star Wars: Episode V - The Empire Strikes Back",
       "image": "https://m.media-amazon.com/images/M/MV5BYmU1NDRjNDgtMzhiMi00NjZmLTg5NGItZDNiZjU5NTU4OTE0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Irvin Kershner (dir.), Mark Hamill, Harrison Ford",
       "imDbRating": "8.7",
     },
     {
@@ -124,7 +109,6 @@
       "rank": "16",
       "title": "The Matrix",
       "image": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Lana Wachowski (dir.), Keanu Reeves, Laurence Fishburne",
       "imDbRating": "8.7",
     },
     {
@@ -132,7 +116,6 @@
       "rank": "17",
       "title": "Goodfellas",
       "image": "https://m.media-amazon.com/images/M/MV5BY2NkZjEzMDgtN2RjYy00YzM1LWI4ZmQtMjIwYjFjNmI3ZGEwXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Martin Scorsese (dir.), Robert De Niro, Ray Liotta",
       "imDbRating": "8.7",
     },
     {
@@ -140,7 +123,6 @@
       "rank": "18",
       "title": "One Flew Over the Cuckoo's Nest",
       "image": "https://m.media-amazon.com/images/M/MV5BZjA0OWVhOTAtYWQxNi00YzNhLWI4ZjYtNjFjZTEyYjJlNDVlL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Milos Forman (dir.), Jack Nicholson, Louise Fletcher",
       "imDbRating": "8.6",
     },
     {
@@ -148,7 +130,6 @@
       "rank": "19",
       "title": "Se7en",
       "image": "https://m.media-amazon.com/images/M/MV5BOTUwODM5MTctZjczMi00OTk4LTg3NWUtNmVhMTAzNTNjYjcyXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "David Fincher (dir.), Morgan Freeman, Brad Pitt",
       "imDbRating": "8.6",
     },
     {
@@ -156,7 +137,6 @@
       "rank": "20",
       "title": "Seven Samurai",
       "image": "https://m.media-amazon.com/images/M/MV5BOWE4ZDdhNmMtNzE5ZC00NzExLTlhNGMtY2ZhYjYzODEzODA1XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_UX128_CR0,1,128,176_AL_.jpg",
-      "crew": "Akira Kurosawa (dir.), Toshirô Mifune, Takashi Shimura",
       "imDbRating": "8.6",
     },
     {
@@ -164,7 +144,6 @@
       "rank": "21",
       "title": "It's a Wonderful Life",
       "image": "https://m.media-amazon.com/images/M/MV5BZjc4NDZhZWMtNGEzYS00ZWU2LThlM2ItNTA0YzQ0OTExMTE2XkEyXkFqcGdeQXVyNjUwMzI2NzU@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Frank Capra (dir.), James Stewart, Donna Reed",
       "imDbRating": "8.6",
     },
     {
@@ -172,7 +151,6 @@
       "rank": "22",
       "title": "The Silence of the Lambs",
       "image": "https://m.media-amazon.com/images/M/MV5BNjNhZTk0ZmEtNjJhMi00YzFlLWE1MmEtYzM1M2ZmMGMwMTU4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Jonathan Demme (dir.), Jodie Foster, Anthony Hopkins",
       "imDbRating": "8.6",
     },
     {
@@ -180,7 +158,6 @@
       "rank": "23",
       "title": "Saving Private Ryan",
       "image": "https://m.media-amazon.com/images/M/MV5BZjhkMDM4MWItZTVjOC00ZDRhLThmYTAtM2I5NzBmNmNlMzI1XkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Steven Spielberg (dir.), Tom Hanks, Matt Damon",
       "imDbRating": "8.6",
     },
     {
@@ -188,7 +165,6 @@
       "rank": "24",
       "title": "City of God",
       "image": "https://m.media-amazon.com/images/M/MV5BOTMwYjc5ZmItYTFjZC00ZGQ3LTlkNTMtMjZiNTZlMWQzNzI5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Fernando Meirelles (dir.), Alexandre Rodrigues, Leandro Firmino",
       "imDbRating": "8.6",
     },
     {
@@ -196,7 +172,6 @@
       "rank": "25",
       "title": "Life Is Beautiful",
       "image": "https://m.media-amazon.com/images/M/MV5BYmJmM2Q4NmMtYThmNC00ZjRlLWEyZmItZTIwOTBlZDQ3NTQ1XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_UX128_CR0,3,128,176_AL_.jpg",
-      "crew": "Roberto Benigni (dir.), Roberto Benigni, Nicoletta Braschi",
       "imDbRating": "8.6",
     }
 
