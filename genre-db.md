@@ -1,3 +1,4 @@
+```
 {
   "genre": "Action"
 },
@@ -25,3 +26,4 @@
 {
   "genre": "Western"
 }
+```
