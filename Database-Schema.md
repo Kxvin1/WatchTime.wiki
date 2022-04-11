@@ -1,6 +1,6 @@
 # Database Schema
 
-![](https://i.imgur.com/u2deGYy.png)
+![](https://i.imgur.com/1FDCwZF.png)
 
 ## Associations
 
