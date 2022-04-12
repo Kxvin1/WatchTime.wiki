@@ -89,5 +89,5 @@
 | userId        | integer       | foreign key, not null |
 | watchStatus   | string        | not null |
 * `userId` references `users` table
-* watchStatus, `unique: true`
+
 
